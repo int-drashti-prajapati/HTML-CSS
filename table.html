@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> 
+        <meta charset="UTF-8">
+        <title>Table</title>
+
+        <style>
+            table {
+                width : 100%;
+                border-color:collapse;
+                text-align: center;
+            }
+
+            caption {
+                font-size: 20px;
+                font-weight: bold;
+                margin-bottom:10px;
+            }
+
+            th, td { 
+                border: 2px solid black;
+                padding: 10px;
+            }
+
+            thead {
+                background-color: #d9edf7;
+            }
+
+            tfoot {
+                background-color: #f2f2f2;
+                font-weight: bold
+            }
+        </style>
+
+    </head>
+    
+    <body>
+        <table> 
+            <caption> Employee Attendence and Salary Report </caption>
+            
+            <thead>
+                <tr>
+                    <th scope="col">ID</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Department</th>
+                    <th scope="col" colspan="2">Attendence</th>
+                    <th scope="col">Salay </th>
+                    <th scope="col">Bonus</th>
+                </tr>
+
+                <tr> 
+                    <th></th>
+                    <th></th>
+                    <th></th>
+                    <th scope="col">Days</th>
+                    <th scope="col">Hours</th>
+                    <th></th>
+                    <th></th>
+                </tr>
+            </thead>
+            
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Rahul</td>
+                    <td rowspan="2">IT</td>
+                    <td>22</td>
+                    <td>200</td>
+                    <td>50,000</td>
+                    <td>5000</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Drashti</td>
+                    <td>22</td>
+                    <td>200</td>
+                    <td>30,000</td>
+                    <td>5000</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Divy</td>
+                    <td>IT</td>
+                    <td>22</td>
+                    <td>200</td>
+                    <td>1,00,000</td>
+                    <td>5000</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Seeta</td>
+                    <td>IT</td>
+                    <td>22</td>
+                    <td>200</td>
+                    <td>50,000</td>
+                    <td>5000</td>
+                </tr>
+
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="3">Total Employees: 4</td>
+                    <td colspan="4">Average Salary: </td>
+                </tr>
+            </tfoot>
+
+        </table>
+    </body>
+</html>
