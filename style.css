@@ -1,0 +1,13 @@
+h1 {
+    font-size: 20px;
+    font-family: sans-serif;
+    font-style: italic;
+    color: rgb(215, 250, 229);
+}
+
+p { 
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+    color: rgb(243, 196, 255);
+}

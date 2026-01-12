@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple HTML Form</title>
+
+    <!-- Very little and simple CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align:center;
+        }
+        form {
+            width: 350px;
+            padding: 15px;
+            border: 1px solid #000;
+            margin: auto;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Registration Form</h2>
+
+<!-- form tag -->
+<form action="#" method="get">
+
+    <!-- Text input -->
+    <label>
+        Name:
+        <input type="text" name="name" placeholder="Enter your name" required>
+    </label>
+
+    <!-- Email input -->
+    <label>
+        Email:
+        <input type="email" name="email" placeholder="Enter your email" required>
+    </label>
+
+    <!-- Password input -->
+    <label>
+        Password:
+        <input type="password" name="password" required>
+    </label>
+
+    <!-- Number input -->
+    <label>
+        Age:
+        <input type="number" name="age" min="1" max="100">
+    </label>
+
+    <!-- Radio buttons -->
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+
+    <!-- Checkbox -->
+    <label>
+        <input type="checkbox" name="terms" required>
+        I agree to the terms
+    </label>
+
+    <!-- Select dropdown -->
+    <label>
+        Country:
+        <select name="country">
+            <option value="">Select</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+        </select>
+    </label>
+
+    <!-- Textarea -->
+    <label>
+        About Yourself:
+        <textarea name="about" rows="3" cols="30"></textarea>
+    </label>
+
+    <!-- Date input -->
+    <label>
+        Date of Birth:
+        <input type="date" name="dob">
+    </label>
+
+    <!-- File upload -->
+    <label>
+        Upload Resume:
+        <input type="file" name="resume">
+    </label>
+
+    <!-- Hidden input -->
+    <input type="hidden" name="formType" value="registration">
+
+    <!-- Buttons -->
+    <br><br>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
+
+
+<!-- p>p>p>p>img
+articl+section
+P{drashti}
+p#part1
+article#a
+p.part1
+section.dog.cat.lion.maggie
+lorem inside tag
+.class x -->
