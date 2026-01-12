@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <!--Inline CSS-->
+        <h1 style="color:red; font-size:20px;">Hello world</h1>
+        <p style="color:yellow;"> This is a paregragh!!</p>
+
+        <!-- Internal CSS-->
+        <style>
+            * {
+                margin: 100;
+                padding: 40;
+            }
+
+            /* h1 {
+                font-size: 20px;
+                font-family: 'Courier New', Courier, monospace;
+                color: aqua;
+            }
+
+            p {
+                font-size: 30px;
+                color: brown;
+            } */
+
+            .Drashti {
+                background-color: rgb(102, 255, 0);
+            }
+
+            /* #H { h1
+                background-color: greenyellow;
+            } */
+
+           /* div > p {
+                color:rgb(194, 12, 43)
+            } */
+
+            /* h3 + p {
+                 color:aqua;
+            } */
+
+            /* h3 ~ p {
+                color: darkblue;  
+            } */
+
+            /* h3:hover {
+                color: darkmagenta;
+            }
+
+            p:focus {
+                color:darkmagenta;
+
+            } */
+             p::first-letter {
+                font-size: 50px;
+             } 
+
+             p::before {
+                content: "👉 ";
+             } 
+            p:not(.fir) {
+                color : grey;
+            }
+
+            :is(h3,h1,p) {
+                font-family: 'Courier New', Courier, monospace;
+            }
+
+           :where(h3){
+            background-color: pink;
+           }
+            
+
+            
+
+        </style>
+
+        <!--External CSS-->
+        <link rel="stylesheet" href="style.css">
+
+        <p>HTML/CSS/JavaScript</p>
+        <h1> Hello world </h1>
+        <p> This is a paregragh!!</p>
+        <div > 
+            <p> Decendent Selector</p> 
+        </div>
+
+        <div class="D">A</div>
+        <p class="fir">Drashti</p>
+        <div>B</div>
+        <div id="H">C</div>
+
+        <div>
+            <p>Direct child</p>
+            <section>
+                <p>Not direct</p>
+            </section>
+       </div>
+
+       <h3>Title</h3>
+       <p>html</p>
+       <p>CSS</p>
+
+
+
+
+
+
+
+
+
+    </body>
+</html>
